@@ -4,7 +4,7 @@ An end-to-end, reproducible banking and finance data analytics project for **Ape
 
 ### Project Links
 - **Live Deployed Dashboard (Vercel):** https://credit-card-fraud-analysis-seven.vercel.app
-- **GitHub Repository:** https://github.com/amanchaurasiya7565/credit-card-fraud-analysis.git
+- **GitHub Repository:** https://github.com/KunalSingh202008/HCL-Project.git
 - **Project Demo Video:** https://drive.google.com/file/d/1gSBMNKwzSn-dqDMjK0aV_hecqWp4ZFip/view?usp=sharing
 - **Full Project Report:** [docs/PROJECT_REPORT.md](docs/PROJECT_REPORT.md)
 
